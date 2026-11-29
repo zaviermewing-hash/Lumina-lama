@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">LuminaCam</string>
+
+    <!-- Camera Modes -->
+    <string name="mode_cinematic">CINEMATIC</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_portrait">PORTRAIT</string>
+    <string name="mode_panorama">PANORAMA</string>
+    <string name="mode_pro">PRO</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_title">Izinkan Akses Kamera</string>
+    <string name="permission_camera_desc">LuminaCam membutuhkan akses kamera dan mikrofon untuk mengambil foto HD, Live Photo bergerak, serta video stabil dengan gimbal.</string>
+    <string name="permission_grant">Aktifkan Kamera</string>
+
+    <!-- Status & Badges -->
+    <string name="ae_af_lock">AE/AF LOCK</string>
+    <string name="gimbal_locked">GIMBAL LOCKED</string>
+    <string name="subject_locked">SUBJECT LOCKED</string>
+    <string name="tap_subject_hint">Ketuk objek (mis. botol minum) untuk mengunci fokus &amp; gimbal</string>
+    <string name="live_photo_saved">Live Photo tersimpan ke Galeri</string>
+    <string name="photo_saved">Foto HD tersimpan ke Galeri</string>
+    <string name="video_saved">Video HD tersimpan ke Galeri</string>
+
+    <!-- Controls Sheet -->
+    <string name="edit">Edit</string>
+    <string name="cancel">Batal</string>
+    <string name="done">Selesai</string>
+    <string name="reset_to_essentials">Reset ke Bawaan</string>
+    <string name="save">Simpan</string>
+    <string name="share_apk_label">Bagikan APK</string>
+    <string name="share_apk_chooser">Bagikan LuminaCam APK via WhatsApp / Telegram</string>
+</resources>
